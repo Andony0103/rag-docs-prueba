@@ -2,7 +2,7 @@
 
 ## ¿Cuál es el código de verificación de prueba?
 
-El código de verificación de prueba es SOLAR-90.
+El código de verificación de prueba es SOLAR-77.
 
 ## ¿Para qué sirve este repositorio?
 
